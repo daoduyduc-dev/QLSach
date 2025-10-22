@@ -86,12 +86,22 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ChiTietPhieuMuonDAL.cs" />
+    <Compile Include="DocGiaDAL.cs" />
     <Compile Include="LoaiSachDAL.cs" />
+    <Compile Include="Models\ChiTietPhieuMuon.cs" />
+    <Compile Include="Models\DocGia.cs" />
     <Compile Include="Models\LoaiSach.cs" />
     <Compile Include="Models\ModelsQLSachDB.cs" />
+    <Compile Include="Models\NhanVien.cs" />
+    <Compile Include="Models\PhieuMuon.cs" />
     <Compile Include="Models\Sach.cs" />
+    <Compile Include="Models\UserAccount.cs" />
+    <Compile Include="NhanVienDAL.cs" />
+    <Compile Include="PhieuMuonDAL.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SachDAL.cs" />
+    <Compile Include="UserAccountDAL.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.Config" />

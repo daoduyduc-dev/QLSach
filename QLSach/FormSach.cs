@@ -275,10 +275,15 @@ namespace QLSach.UI
         {
             using (var f = new frmLoaiSach())
             {
-                f.FormClosed += (s, a) => LoadLoai();
+                f.FormClosed += (s, a) =>
+                {
+                    LoadLoai();
+                    LoadLoaiFilter();
+                };
                 f.ShowDialog(this);
             }
         }
+
 
         private void mnuThongKe_Click(object sender, EventArgs e)
         {
@@ -291,6 +296,26 @@ namespace QLSach.UI
         {
             frmThongKe f = new frmThongKe();
             f.ShowDialog(); // mở dạng dialog (chặn form chính)
+        }
+
+        private void quảnLýĐộcGiảToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmDocGia().ShowDialog();
+        }
+
+        private void quảnLýNhânViênToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmNhanVien().ShowDialog();
+        }
+
+        private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            new frmPhieuMuon().ShowDialog();
         }
     }
 }

@@ -28,10 +28,21 @@ namespace QLSach.UI
 
         private void btnThem_Click(object sender, EventArgs e)
         {
-            _service.Add(txtTenLoai.Text);
-            MessageBox.Show("Thêm thể loại thành công!");
-            LoadData(); txtTenLoai.Clear();
+            try
+            {
+                _service.Add(txtTenLoai.Text);
+                MessageBox.Show("Thêm thể loại thành công!", "Thông báo",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                LoadData();
+                txtTenLoai.Clear();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Lỗi nhập liệu",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
         }
+
 
         private void btnSua_Click(object sender, EventArgs e)
         {
